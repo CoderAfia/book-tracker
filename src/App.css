@@ -300,3 +300,26 @@ h1 {
 .remove-btn:hover {
   color: #c4956a;
 }
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  .search-bar {
+    max-width: 100%;
+  }
+
+  .main-layout {
+    flex-direction: column;
+  }
+
+  .right-panel {
+    width: 100%;
+    position: static;
+  }
+
+  .book-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
