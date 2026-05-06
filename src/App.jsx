@@ -54,7 +54,7 @@ function App() {
   return (
     <div className="container">
       <h1>📚 Book Tracker</h1>
-      <p className="subtitle">Search for books you love</p>
+      <p className="subtitle">Track everything you read</p>
 
       <div className="search-bar">
         <input
